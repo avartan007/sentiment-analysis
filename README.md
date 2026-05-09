@@ -57,19 +57,3 @@ To run using the workspace virtual environment detected earlier (if present):
 /path/to/venv/bin/python app.py
 ```
 
-## Pushing to GitHub
-
-Initialize a repo locally, add a remote and push (example):
-
-```bash
-cd sentiment-analysis-pro
-git init
-git add .
-git commit -m "Initial commit: Sentiment Analysis Pro"
-git branch -M main
-git remote add origin git@github.com:YOUR_USERNAME/sentiment-analysis-pro.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub user/org. If you prefer HTTPS remotes, use the HTTPS remote URL instead.
-# sentiment-analysis
